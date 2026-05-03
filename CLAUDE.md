@@ -7,6 +7,7 @@ This repo is an ICM (Interpretable Context Methodology) workspace for Hamza's pe
 | Workspace | Path | Purpose |
 |---|---|---|
 | LinkedIn post pipeline | `workspaces/linkedin-post/` | 4-stage pipeline (idea → research → outline → draft) for personal LinkedIn posts |
+| Dashboard UI | `apps/dashboard/` | Next.js app for editing context files + capturing ideas. Local-only (`npm run dev`). |
 
 ## How to use this repo
 

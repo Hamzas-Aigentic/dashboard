@@ -16,3 +16,10 @@
 
 # Logs
 *.log
+
+# Dashboard (Next.js app)
+apps/dashboard/node_modules/
+apps/dashboard/.next/
+apps/dashboard/.env.local
+apps/dashboard/.vercel/
+apps/dashboard/next-env.d.ts
